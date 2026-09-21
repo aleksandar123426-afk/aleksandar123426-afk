@@ -1,6 +1,6 @@
 # Hi there, I'm Aleksandar! 👋
 
-I am a 12-year-old passionate Game Developer and Web Developer from Belgrade, Serbia. I love exploring new technologies, designing clean websites, and writing code for games. Currently, I am dedicated to expanding my knowledge and building creative digital experiences.
+I am a 13 -year-old passionate Game Developer and Web Developer from Belgrade, Serbia. I love exploring new technologies, designing clean websites, and writing code for games. Currently, I am dedicated to expanding my knowledge and building creative digital experiences.
 
 ---
 
